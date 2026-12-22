@@ -1,0 +1,5 @@
+z=23 M=111546435: max|E| = 9172038645/111546435 = 82.226193 at s=23709094; rms=11.5774
+FFT certification: max |c - round(c)| = 1.118e-08; a-priori bound 10*eps*log2(N)*||u||^2 = 2.269e-06
+sha256[:16] of M*E array: 707d8b2bc012a360  time 23s
+exact inclusion-exclusion re-check of argmax + 2000 random s: True
+2^(j-1) = 128 ; max|E| / 2^(j-1) = 0.6424

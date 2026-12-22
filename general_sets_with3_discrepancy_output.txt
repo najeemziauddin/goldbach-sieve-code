@@ -1,0 +1,4 @@
+2 76 sets containing 3: sup max|E| = 1.6632 at [3, 389]  2^(j-1)= 2
+3 378 sets containing 3: sup max|E| = 5.501 at [3, 107, 113]  2^(j-1)= 4
+4 286 sets containing 3: sup max|E| = 13.6785 at [3, 11, 31, 37]  2^(j-1)= 8
+5 70 sets containing 3: sup max|E| = 21.8079 at [3, 17, 19, 23, 29]  2^(j-1)= 16

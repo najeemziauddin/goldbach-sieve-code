@@ -1,0 +1,6 @@
+[3, 5, 7, 11] max V/(L D max(2,Pi_L)) = 0.4416   (old bound ratio 0.7922)
+[3, 5, 7, 11, 13] max V/(L D max(2,Pi_L)) = 0.4505   (old bound ratio 0.8082)
+[3, 5, 7, 101] max V/(L D max(2,Pi_L)) = 0.4300   (old bound ratio 0.7737)
+[3, 5, 103, 107] max V/(L D max(2,Pi_L)) = 0.4038   (old bound ratio 0.7270)
+[3, 7, 11, 13, 17] max V/(L D max(2,Pi_L)) = 0.4127   (old bound ratio 0.7743)
+[3, 5, 7, 31, 37] max V/(L D max(2,Pi_L)) = 0.4241   (old bound ratio 0.7848)

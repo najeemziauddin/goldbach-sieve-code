@@ -1,0 +1,5 @@
+[3, 5, 7] avg exact formula err 1.47e-11 | max avgV/(L(Dbar-P)) 0.8424 | pointwise max V/bound 0.7714
+[3, 5, 7, 11] avg exact formula err 2.62e-09 | max avgV/(L(Dbar-P)) 0.8704 | pointwise max V/bound 0.7922
+[5, 7, 11] avg exact formula err 1.60e-09 | max avgV/(L(Dbar-P)) 0.8823 | pointwise max V/bound 0.3766
+[3, 5, 7, 11, 13] avg exact formula err 9.16e-06 | max avgV/(L(Dbar-P)) 0.8900 | pointwise max V/bound 0.8082
+tent lemma violations 0

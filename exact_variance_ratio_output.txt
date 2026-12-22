@@ -1,0 +1,12 @@
+C_n(h) formula vs brute force: True
+z= 3 M=     3 exhaustive: max Q = 2/3 = 0.666667 at n=1 (gcd(n,M)=1), L=1; #(n,L) with Q>1: 0
+z= 5 M=    15 exhaustive: max Q = 4/5 = 0.800000 at n=1 (gcd(n,M)=1), L=1; #(n,L) with Q>1: 0
+z= 7 M=   105 exhaustive: max Q = 6/7 = 0.857143 at n=1 (gcd(n,M)=1), L=1; #(n,L) with Q>1: 0
+z=11 M=  1155 exhaustive: max Q = 68/77 = 0.883117 at n=1 (gcd(n,M)=1), L=1; #(n,L) with Q>1: 0
+z=13 M= 15015 exhaustive: max Q = 82/91 = 0.901099 at n=1 (gcd(n,M)=1), L=1; #(n,L) with Q>1: 0
+-- restricted to L >= 2 (exhaustive, exact) --
+z= 5: max_(n, L>=2) Q = 0.600000 at n=1 (gcd=1), L=2
+z= 7: max_(n, L>=2) Q = 0.714286 at n=1 (gcd=1), L=2
+z=11: max_(n, L>=2) Q = 0.794844 at n=26 (gcd=1), L=5
+z=13: max_(n, L>=2) Q = 0.850276 at n=359 (gcd=1), L=5
+z=17 M=255255 sample of 184 n: max Q = 0.912734 (exact re-check) at n=1 (gcd=1), L=1

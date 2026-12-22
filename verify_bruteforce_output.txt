@@ -1,0 +1,2 @@
+Thm 4.15 brute force: cases 18607867 violations 0 max ratio 0.4416
+Lemma 4.14 brute force mismatches: 0

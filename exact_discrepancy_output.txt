@@ -1,0 +1,8 @@
+brute-force cross-check: True
+z= 3 M=        3 max|E| = 1/3 = 0.333333 at s=1  rms=0.2722  odd-symmetry check: True  sha256[:16]=c20208b42951b017
+z= 5 M=       15 max|E| = 21/15 = 1.400000 at s=4  rms=0.6971  odd-symmetry check: True  sha256[:16]=7ef5e7591ce9c0bd
+z= 7 M=      105 max|E| = 270/105 = 2.571429 at s=27  rms=1.1920  odd-symmetry check: True  sha256[:16]=734666c15ea70867
+z=11 M=     1155 max|E| = 6075/1155 = 5.259740 at s=292  rms=1.7734  odd-symmetry check: True  sha256[:16]=0afefb3c5f3938c4
+z=13 M=    15015 max|E| = 163845/15015 = 10.912088 at s=2326  rms=3.0441  odd-symmetry check: True  sha256[:16]=a0a6beee512dde5f
+z=17 M=   255255 max|E| = 5193540/255255 = 20.346477 at s=110961  rms=3.8755  odd-symmetry check: True  sha256[:16]=d36db67a8a90b0aa
+z=19 M=  4849845 max|E| = 228203580/4849845 = 47.053788 at s=1422573  rms=6.6789  odd-symmetry check: n/a (half range)  sha256[:16]=77b5036c1afde634

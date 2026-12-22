@@ -1,0 +1,4 @@
+[3, 5, 7] class-average formula max err 2.34e-13  max over classes,L of E_g V/(L D_g) = 0.8571
+[3, 5, 7, 11] class-average formula max err 3.75e-11  max over classes,L of E_g V/(L D_g) = 0.8831
+[5, 7, 11] class-average formula max err 9.59e-12  max over classes,L of E_g V/(L D_g) = 0.6494
+[3, 5, 7, 11, 13] class-average formula max err 6.69e-09  max over classes,L of E_g V/(L D_g) = 0.9011
